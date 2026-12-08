@@ -1,0 +1,46 @@
+ <!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website của đầu tay của cancudz3</title>
+</head>
+<body>
+    <img width="150" src="https://github.com/cancudz3/calivatuangay/blob/main/%E1%BA%A3nh%20cccd%20c%E1%BB%A7a%20tao.jpg?raw=true" alt="Ảnh đại diện"/>
+    
+    <h3>Xin chào mọi người, đây là website đầu tiên của mình và mình muốn giới thiệu một chút về bản thân:</h3>
+    <p>Họ tên: Nguyễn Văn Duy</p>
+    <div>Công việc: học sinh lớp 12A2 THPT Bãi Cháy</div>
+    
+    <div>
+        <p>sở thích của mình là:</p>
+        <ul>
+            <li>Ăn</li>
+            <li>ngủ</li>
+            <li>ỉa</li>
+        </ul>
+    </div>
+
+    <h3>Sau đây là một câu hỏi mình muốn hỏi các bạn:</h3>
+    <div>
+        <label>điền tên bạn vào đây</label>
+        <input type="text" placeholder="tên mình là"/>
+    </div>
+    
+    <br>
+    <label>bố mẹ bạn biết bạn bị gay không?</label>
+    <select>
+        <option>biết rồi</option>
+        <option>chưa biết</option>
+    </select>
+    
+    <br><br>
+    <input type="text" placeholder="Ý kiến khác"/>
+    <button>gửi</button>
+    
+    <br><br>
+    <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ&list=RDdQw4w9WgXcQ&start_radio=1">bấm vào đây đi</a>
+    <br>
+    <a href="https://www.youtube.com/watch?v=BbeeuzU5Qc8">đây nữa</a>
+</body>
+</html>
